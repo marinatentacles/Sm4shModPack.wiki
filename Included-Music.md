@@ -1,10 +1,14 @@
-75m
+When adding new music, I really tried hard not to let my bias get in the way, otherwise Moon from DuckTales Remastered would be on EVERY STAGE... I wanted to add songs that I felt fit well with a stage. I also aimed to add songs that should have been put in, in the first place (One-Winged Angel on Midgar, anyone?)
+
+There are currently over 260 additional songs in this mod pack.
+
+### 75m
 
 -   Mario vs. Donkey Kong - 1st & 4th Fight With Donkey Kong
 -   Mario vs. Donkey Kong 2: March of the Minis - 1st Floor, Mushroom Mayhem I
 -   Donkey Kong Country (SNES) - Fear Factory
 
-Battlefield
+### Battlefield
 
 -   Super Smash Bros. Melee - Battlefield
 -   D4: Dark Dreams Don't Die - Theme of D4
@@ -14,13 +18,13 @@ Battlefield
 -   Final Fantasy XIII - Blinded By Light
 -   Final Fantasy XIII-2 - Paragidm Shift
 
-Boxing Ring
+### Boxing Ring
 
 -   Punch-Out!! (Nes) - Fight (Main Theme)
 -   Punch-Out!! (Wii) - Doc Louis's Punch-Out!! Medley
 -   Paper Mario: TTYD - Boss: Rawk Hawk
 
-Bridge of Eldin
+### Bridge of Eldin
 
 -   The Legend of Zelda: Twilight Princess - Blizzeta Battle Second Half
 -   The Legend of Zelda: Twilight Princess - Stallord Battle Second Half
@@ -28,7 +32,7 @@ Bridge of Eldin
 -   Link's Crossbow Training - Title Theme
 -   Hyrule Warriors - Hyrule Field (Twilight Princess)
 
-Castle Siege
+### Castle Siege
 
 -   Fire Emblem Awakening - Duty (Ablaze)
 -   SoulCalibur V - Wings of Sorrow
@@ -38,7 +42,7 @@ Castle Siege
 -   Tales of Xillia - Believe in Oneself
 -   Castle Crashers - Four Brave Champions
 
-Coliseum
+### Coliseum
 
 -   Fire Emblem Fates - Road Taken (Roar)
 -   Fire Emblem Fates - Temporal Dreams
@@ -49,14 +53,14 @@ Coliseum
 -   SoulCalibur V - The Invincible Blade
 -   SoulCalibur V - A High-Spirited Tiger
 
-Delfino Plaza
+### Delfino Plaza
 
 -   Super Mario Sunshine - Bianco Hills
 -   Super Mario Sunshine - Gelato Beach
 -   Splatoon - Splattack! (Squid Squad)
 -   Splatoon - Ink Me Up
 
-Dream Land 64
+### Dream Land 64
 
 -   Kirby Triple Deluxe - Attack! (Boss Battle)
 -   Kirby Triple Deluxe - Lollipop Land 4 (Ghost Area)
@@ -64,31 +68,31 @@ Dream Land 64
 -   Kirby Air Ride - City Trial
 -   Kirby Super Star - Spring Breeze - Float Islands
 
-Duck Hunt
+### Duck Hunt
 
 -   NES Remix - Title Theme
 -   DuckTales Remastered - Title Theme
 
-Final Destination
+### Final Destination
 
 -   Code Name: S.T.E.A.M. - Showdown
 -   SoulCalibur V - Venice Rooftops (SCV Remix)
 
-Flat Zone X
+### Flat Zone X
 
 -   Game & Watch Gallery 4 - Donkey Kong 3
 -   Nintendo 3DS System - Famicom Memories (Custom Menu Theme)
 -   Super Paper Mario - Brobot L-Type Battle
 -   Bit.Trip - Blackout City
 
-Gamer
+### Gamer
 
 -   Dance Dance Revolution Mario Mix - Mario - Starring Wario!
 -   Battletoads (Genesis) - Surf City
 -   Michael Jackson's Moonwalker (Genesis) - Smooth Criminal
 -   Michael Jackson's Moonwalker (Genesis) - Billie Jean
 
-Garden of Hope
+### Garden of Hope
 
 -   Pikmin 2 - Boss Battle
 -   Pikmin 3 - Plasm Wraith
@@ -97,7 +101,7 @@ Garden of Hope
 -   Mario Kart 8 - Wild Woods
 -   LittleBigPlanet - Gardens
 
-Gaur Plain
+### Gaur Plain
 
 -   Xenoblade Chronicles X - Primordia
 -   Xenoblade Chronicles X - Noctilum
@@ -107,7 +111,7 @@ Gaur Plain
 -   Xenoblade Chronicles X - Uncontrollable
 -   Baten Kaitos: Eternal Wings and the Lost Ocean - The True Mirror
 
-Halberd
+### Halberd
 
 -   Kirby Super Star - Halberd (Revenge of Meta Knight)
 -   Kirby Air Ride - Vs. King DDD
@@ -115,12 +119,12 @@ Halberd
 -   Kirby Triple Deluxe - Another Dimension
 -   Super Smash Bros Melee - The Fountain of Dreams
 
-Hyrule Castle 64
+### Hyrule Castle 64
 
 -   Super Smash Bros. Melee - Saria's Song
 -   SoulCalibur II - Link's Theme
 
-Jungle Hijinxs
+### Jungle Hijinxs
 
 -   Donkey Kong Country 2 - Snakey Chantey
 -   Donkey Kong Country Returns - Treetop Rock Returns
@@ -129,7 +133,7 @@ Jungle Hijinxs
 -   DuckTales: Remastered - The Amazon
 -   DuckTales: Remastered - African Mines
 
-Kalos Pokémon League
+### Kalos Pokémon League
 
 -   Pokémon Colosseum - Mt. Battle
 -   Pokémon X / Pokémon Y - Battle! Friend
@@ -139,7 +143,7 @@ Kalos Pokémon League
 -   Pokémon X / Pokémon Y - Battle! Gym Leader
 -   Pokémon X / Pokémon Y - Battle! Elite Four
 
-Kongo Jungle
+### Kongo Jungle
 
 -   Super Smash Bros. Melee - Kong Jungle (DK Rap)
 -   Donkey Kong Country - Gangplank Galleon
@@ -149,36 +153,36 @@ Kongo Jungle
 -   The Lion King (Genesis) - I Just Can't Wait To Be King
 -   The Lion King (Genesis) - Hakuna Matata
 
-Luigi's Mansion
+### Luigi's Mansion
 
 -   New Super Mario Bros. Wii - Ghost House
 -   Mario Kart 8 - Twisted Mansion
 -   Castlevania: Symphony of the Night - Dracula's Castle
 -   DuckTales: Remastered - Transylvania
 
-Lylat Cruise
+### Lylat Cruise
 
 -   Star Fox Zero - Star Wolf's Theme
 
-Mario Circuit (MK:8)
+### Mario Circuit (MK:8)
 
 -   Mario Kart 8 - Title Screen
 -   Mario & Sonic at the Sochi 2014 Olympic Winter Games - Groove Pipe Snowboard (Mushroom Bridge)
 -   Wreck-It Ralph (Wii) - Sugar Rush
 
-Mario Circuit (MK![:D](data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 "big grin    :D")S)
+### Mario Circuit
 
 -   Super Mario 3D World - Mount Must Dash
 -   Mario & Sonic at the Olympic Winter Games (Wii) - Dream Freestyle Ski Cross (Mario Circuit)
 
-Mario Galaxy
+### Mario Galaxy
 
 -   Super Mario 64 - Dire, Dire Docks
 -   Super Mario Galaxy - Buoy Base Galaxy - Above Water
 -   Super Mario Galaxy - Purple Comet
 -   Paper Mario: TTYD - X-Naut Base
 
-Menu
+### Menu
 
 -   Project M - Main Theme
 -   Project M - Main Theme (Remix)
@@ -191,7 +195,7 @@ Menu
 -   Katamari Damacy - Que Sera Sera
 -   Persona 5 - Main Theme (PV04)
 
-Midgar
+### Midgar
 
 -   Final Fantasy VII - One-Winged Angel
 -   Final Fantasy VII - J-E-N-O-V-A
@@ -203,7 +207,7 @@ Midgar
 -   Bravely Default - Conflict's Chime
 -   Bravely Default - Serpent Eating the Horizon
 
-Miiverse
+### Miiverse
 
 -   Nintendo 3DS System - Nintendo eShop Alternate Theme
 -   Nintendo 3DS System - Internet Settings
@@ -211,14 +215,14 @@ Miiverse
 -   Jetpack Joyride - Level Theme
 -   God Hand: Gene's Rock-A-Bye
 
-Mushroom Kingdom U
+### Mushroom Kingdom U
 
 -   Paper Mario: TTYD - Petal Meadows
 -   Paper Mario: TTYD - Battle
 -   Paper Mario: TTYD - Main Menu
 -   Super Mario 3D Land - Retro Land
 
-Norfair
+### Norfair
 
 -   Super Smash Bros - Planet Zebes
 -   Golden Sun: The Lost Age - Magma Rock
@@ -229,7 +233,7 @@ Norfair
 -   Borderlands 2 - Boss - Handsome Jack
 -   Mass Effect - Virmire Ride
 
-Onett
+### nett
 
 -   EarthBound - Fourside
 -   EarthBound - Battle Medley
@@ -238,7 +242,7 @@ Onett
 -   Undertale - Dogsong
 -   Undertale - Hopes and Dreams / SAVE the World
 
-Orbital Gate Assault
+### Orbital Gate Assault
 
 -   Super Smash Bros. - Sector Z
 -   Star Fox Adventures - Meteo
@@ -247,29 +251,29 @@ Orbital Gate Assault
 -   Star Fox Zero - Sector Alpha
 -   Star Fox Zero - Sector Omega
 
-Pac-Land
+### Pac-Land
 
 -   PAC-MANIA - BLOCK TOWN
 -   PAC-MANIA - PAC-MAN'S PARK
 -   PAC-MAN and the Ghostly Adventures: Title Theme
 
-Palutena's Temple
+### Palutena's Temple
 
 -   Kid Icarus: Uprising - That First Town
 -   Ys I & II Chronicles - Palace of Solomon
 -   Ni no Kuni: Wrath of the White Witch - Boss Battle
 -   Shadow of the Colossus - Revived Power
 
-Peach's Castle 64
+### Peach's Castle 64
 
 -   Super Mario 64 - Main Theme/Bob-omb Battlefield
 -   Mario & Sonic at the Olympic Winter Games (Wii) - Bob-omb Battlefield (Super Mario 64)
 
-Pilotwings
+### Pilotwings
 
 -   DuckTales Remastered - The Moon
 
-Pirate Ship
+### Pirate Ship
 
 -   The Legend of Zelda: The Wind Waker - The Great Sea
 -   The Legend of Zelda: The Wind Waker - Departure/Pirate Ship
@@ -279,7 +283,7 @@ Pirate Ship
 -   The Legend of Zelda: The Wind Waker HD - Mini Boss
 -   The Legend of Zelda: The Wind Waker HD - Halmoric King
 
-Pokémon Stadium 2
+### Pokémon Stadium 2
 
 -   Super Smash Bros. - Saffron City
 -   Pokémon XD: Gale of Darkness - Battle Mode
@@ -287,7 +291,7 @@ Pokémon Stadium 2
 -   Pokkén Tournament - Neos City
 -   Pokkén Tournament - Ferrum Stadium
 
-Port Town Aero Dive
+### Port Town Aero Dive
 
 -   F-Zero GX - Night of Big Blue
 -   F-Zero GX - Cosmo Terminal
@@ -295,35 +299,35 @@ Port Town Aero Dive
 -   Mario Kart 8 - Big Blue
 -   Sonic Riders - Metal City
 
-Pyrosphere
+### Pyrosphere
 
 -   Medroid Prime - Magmoor Caverns
 -   Medroid Prime - Phendrana Drifts Depths
 -   Metroid Prime - Torvus Bog
 -   Halo 4 - Last Man Standing
 
-Skyloft
+### Skyloft
 
 -   Hyrule Warriors - Skyloft
 -   Hyrule Warriors - Kakariko Village
 
-Skyworld
+### Skyworld
 
 -   Kid Icarus: Uprising - Main Theme
 -   Kid Icarus: Uprising - The Return of Palutena
 
-Smashville
+### Smashville
 
 -   Banjo Kazooie - Spiral Mountains
 -   Banjo Kazooie - Click Clock Woods
 -   Conker's Bad Fur Day - Windy and Co.
 
-Super Mario Maker
+### Super Mario Maker
 
 -   Super Mario All Stars - Athletic (Super Mario Bros. 3)
 -   Hotel Mario - Credits
 
-Suzaku Castle
+### Suzaku Castle
 
 -   Street Fighter II - Guile Stage
 -   Street Fighter II - Chun Li Stage
@@ -334,18 +338,18 @@ Suzaku Castle
 -   Street Fighter X Mega Man - Ryu Stage
 -   Street Fighter X Mega Man - Boss
 
-Temple
+### Temple
 
 -   Hyrule Warriors - Silent Guardians
 -   Golden Sun - Venus Lighthouse
 -   Golden Sun - Sol Sanctum (Calm Wind Arrangement)
 
-The Great Cave Offensive
+### The Great Cave Offensive
 
 -   Kirby's Return to Dream Land - Super Ability
 -   Kirby Air Ride - Stadium - Drag Race
 
-Town and City
+### Town and City
 
 -   Animal Crossing: City Folk - KK House
 -   Animal Crossing: New Leaf - KK Disco
@@ -356,7 +360,7 @@ Town and City
 -   Mario Kart 8: Animal Crossing (Winter)
 -   Capcom vs. SNK 2: Mark of the Millennium 2001 - Happiness (Barentsburg Stage)
 
-Umbra Clocktower
+### Umbra Clocktower
 
 -   Bayonetta - Fly Me to the Moon (∞ Climax Mix)
 -   Bayonetta 2 - Moon River (∞ Climax Mix)
@@ -365,12 +369,12 @@ Umbra Clocktower
 -   Ys: The Oath in Felghana - The Boy's Got Wings
 -   Todd Terje - Svensk Sas
 
-Wii Fit Studio
+### Wii Fit Studio
 
 -   Wii Sports Club - Profile Menu
 -   Mario Sports Mix - Mario Stadium
 
-Wily Castle
+### Wily Castle
 
 -   Megaman Battle Network - Net Battle Theme ~ Operation!
 -   Megaman Battle Network - Net Battle Theme ~ Cyber Battle
@@ -383,7 +387,7 @@ Wily Castle
 -   Mighty No. 9 - Boss Battle
 -   Mighty No. 9 - Military Base
 
-Windy Hill Zone
+### Windy Hill Zone
 
 -   Sonic 3 and Knuckles - Sonic3 MegaD Mix (Data Select Remix)
 -   Sonic CD - Sonic Boom
@@ -395,13 +399,13 @@ Windy Hill Zone
 -   Freedom Planet - MEANIE Boss! (Minor Boss Battle)
 -   Freedom Planet - Major Boss Battle
 
-Woolly World
+### Woolly World
 
 -   Yoshi's Story - Yoshi's Story Theme
 -   Yoshi's Story - Love Is In The Air
 -   Yoshi's Story - Yoshi's Song
 
-Wrecking Crew
+### Wrecking Crew
 
 -   Mighty Switch Force - Title Theme
 -   Mighty Switch Force - Love You Love You Love
@@ -414,11 +418,11 @@ Wrecking Crew
 -   Viewtiful Joe - Blue The Justice (Captain Blue's Theme)
 -   Scott Pilgrim vs. The World: The Game - Another Winter
 
-Wuhu Island
+### Wuhu Island
 
 -   Mario Kart 7 - Wuhu Loop/Maka Wuhu
 
-Yoshi's Island (SSBM)
+### Yoshi's Island (SSBM)
 
 -   Super Mario World - Overworld
 -   Super Mario World - Athletic
