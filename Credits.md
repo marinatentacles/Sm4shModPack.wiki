@@ -1,4 +1,4 @@
-### New Music List
+### Music
 
 **75m**
 
@@ -742,7 +742,7 @@
 
 --------
 
-### Featured Modders:
+### Featured Modders
 
 These awesome members of the Smash modding community have contributed a considerable number of mods that are featured in this mod pack. Not only do they make awesome mods that look good, sound good, and are fun to use - they also inspire me and other members of the Smash modding community.
 
@@ -772,7 +772,7 @@ These awesome members of the Smash modding community have contributed a consider
 -   VGIII
 -   Xerom
 
-### Special Thanks:
+### Special Thanks
 
 Every big project needs a second (or third, or fourth) set of eyes to check for bugs and glitches. Thank you to all of the beta testers who made sure that this mod pack is bug-free and fun to play!
 
